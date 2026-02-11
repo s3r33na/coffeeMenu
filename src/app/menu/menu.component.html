@@ -1,0 +1,149 @@
+<div class="bg-creamy-latte min-h-screen font-sans">
+  @if (storeInfo() ; as info) {
+  <div class="relative w-full">
+    <div class="relative h-48 md:h-64 w-full">
+      <img
+        [src]="info.coverImage"
+        class="w-full h-full object-cover"
+        alt="Store Cover"
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-t from-rich-espresso/70 to-transparent"
+      ></div>
+    </div>
+
+    <div
+      class="relative px-4 -mt-10 mx-4 bg-white pb-6 pt-2 shadow-lg rounded-3xl border border-warm-amber/10 mb-6"
+    >
+      <div class="relative -mt-12 mb-2 flex justify-between items-end">
+        <div
+          class="w-20 h-20 bg-white p-1 rounded-2xl shadow-md z-10 border border-warm-amber/10"
+        >
+          <img
+            [src]="info.logoImage"
+            class="w-full h-full object-cover rounded-xl"
+            alt="Logo"
+          />
+        </div>
+
+        <div class="flex flex-col items-end mb-1">
+          <div class="flex items-center gap-1 "></div>
+          <span class="text-xs text-rich-espresso/50">
+            <i class="fi fi-rr-star text-warm-amber"></i>
+          </span>
+        </div>
+      </div>
+
+      <h1
+        class="text-2xl font-serif font-bold text-rich-espresso mb-1 leading-tight uppercase tracking-tight"
+      >
+        {{ info.name }}
+      </h1>
+
+      <p class="text-sm text-deep-crimson font-medium mb-4 italic">
+        {{ info.cuisine }}
+      </p>
+
+      <div class="flex items-center gap-4 mb-6 flex-wrap">
+        <div
+          class="flex items-center gap-1.5 text-rich-espresso/70 text-xs font-medium bg-warm-amber/10 px-2 py-1 rounded-lg"
+        >
+          <i class="fi fi-rr-clock text-warm-amber"></i>
+          <span>{{ info.time }}</span>
+          <span class="mx-1 text-warm-amber/50"> preparation time</span>
+        </div>
+
+        @if (info.cashback) {
+        <div
+          class="bg-deep-crimson text-white text-[10px] font-bold px-3 py-1 rounded-full flex items-center gap-1 ml-auto"
+        >
+          {{ info.cashback }}
+          
+        </div>
+        }
+      </div>
+
+      <div class="relative">
+        <i
+          class="fi fi-rr-search absolute left-4 top-1/2 -translate-y-1/2 text-warm-amber text-lg"
+        ></i>
+        <input
+          [formControl]="searchControl"
+          type="text"
+          [placeholder]="'Search specialty croissants...'"
+          class="w-full bg-creamy-latte border border-warm-amber/20 rounded-xl py-3 pl-11 pr-4 text-sm outline-none font-medium focus:ring-2 focus:ring-deep-crimson transition-all placeholder-rich-espresso/40 text-rich-espresso shadow-inner"
+        />
+      </div>
+    </div>
+  </div>
+  }
+
+  <div class="px-4 pb-20">
+    @if (filteredMenu(); as categories) { @for (cat of categories; track
+    cat.category) {
+    <h2
+      class="text-deep-crimson font-serif text-xl font-bold uppercase tracking-widest mb-4 mt-8 px-2"
+    >
+      {{ cat.category }}
+    </h2>
+
+    <div
+      class="flex flex-nowrap flex-row-2 overflow-x-auto gap-4 pb-4 px-2 no-scrollbar md:pb-0"
+    >
+      @for (item of cat.items; track item.name) {
+      <div
+        class="min-w-40 w-40 max-w-60 md:w-full mb-2 bg-white rounded-2xl p-3 shadow-sm border border-warm-amber/5 flex flex-col group active:scale-95 transition-transform shrink-0"
+      >
+        <div
+          class="relative w-full aspect-square mb-3 rounded-xl overflow-hidden bg-creamy-latte"
+        >
+          @if (item.image) {
+          <img
+            [src]="item.image"
+            class="w-full h-full object-cover"
+            [alt]="item.name"
+          />
+          } @else {
+          <div
+            class="w-full h-full flex items-center justify-center text-warm-amber/20"
+          >
+            <i class="fi fi-ss-coffee-beans text-3xl"></i>
+          </div>
+          }
+
+          <button
+            class="absolute bottom-2 right-2 w-8 h-8 bg-deep-crimson text-white rounded-lg flex items-center justify-center shadow-lg shadow-deep-crimson/20"
+          >
+            <i class="fi fi-ts-croissant text-lg mt-2"></i>
+          </button>
+        </div>
+
+        <div class="flex flex-col grow">
+          <span
+            class="text-rich-espresso font-bold text-sm leading-tight mb-1 line-clamp-2"
+          >
+            {{ item.name }}
+          </span>
+
+          <div class="mt-auto flex justify-between items-center">
+            <span class="text-deep-crimson font-black text-sm">
+              {{ item.price }}
+            </span>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+    } }
+  </div>
+  <footer
+    class="h-6 w-full bg-deep-crimson"
+    style="
+      background-image: repeating-conic-gradient(
+        #8b0000 0% 25%,
+        #a00000 0% 50%
+      );
+      background-size: 16px 16px;
+    "
+  ></footer>
+</div>

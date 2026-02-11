@@ -1,0 +1,122 @@
+{
+  "business_name": "BAN",
+  "tagline": "Specialty croissants & Unlimited Coffee",
+  "menu_categories": [
+    {
+      "category": "Assembly Coffee",
+      "items": [
+        { "name": "Espresso Single", "price": "2.50 JD", "image": "menu/espresso-single.jpeg" },
+        { "name": "Espresso Double", "price": "3.50 JD", "image": "menu/espresso-double.jpg" },
+        { "name": "Decaf Espresso", "price": "2.50 JD", "image": "menu/decaf-espresso.jpg" },
+        { "name": "Cortado", "price": "3.95 JD", "image": "menu/cortado.jpg" },
+        { "name": "Espresso Macchiato", "price": "2.50 JD", "image": "menu/espresso-macchiato.jpg" },
+        { "name": "Turkish Coffee Single", "price": "2.50 JD", "image": "menu/turkish-single.jpg" },
+        { "name": "Turkish Coffee Double", "price": "3.50 JD", "image": "menu/turkish-single.jpg" },
+        { "name": "American", "price": "3.25 JD", "image": "menu/american.jpg" },
+        { "name": "Long Black", "price": "3.50 JD", "image": "menu/long-black.jpg" },
+        { "name": "Flat White", "price": "3.95 JD", "image": "menu/flat-white.jpg" },
+        { "name": "Latte", "price": "3.75 JD", "image": "menu/latte.jpg" },
+        { "name": "Cappuccino", "price": "3.75 JD", "image": "menu/cappuccino.jpg" },
+        { "name": "Spanish Latte", "price": "3.95 JD", "image": "menu/spanish-latte.jpg" },
+        { "name": "Mocha", "price": "3.75 JD", "image": "menu/mocha.jpg" },
+        { "name": "White Mocha", "price": "3.75 JD", "image": "menu/white-mocha.jpg" },
+        { "name": "Matcha", "price": "3.95 JD", "image": "menu/matcha.jpg" },
+        { "name": "Hot Chocolate", "price": "3.75 JD", "image": "menu/hot-chocolate.jpg" },
+        { "name": "Macchiato", "price": "3.95 JD", "image": "menu/macchiato.jpg" }
+      ]
+    },
+    {
+      "category": "Ice Coffee",
+      "items": [
+        { "name": "Ice Latte", "price": "3.75 JD", "image": "menu/latte.jpg" },
+        { "name": "Fredo Cappuccino", "price": "3.75 JD", "image": "menu/cappuccino.jpg" },
+        { "name": "Ice Spanish", "price": "3.95 JD", "image": "menu/spanish-latte.jpg" },
+        { "name": "Ice Americano", "price": "3.75 JD", "image": "menu/american.jpg" },
+        { "name": "Ice Choco", "price": "3.95 JD", "image": "menu/choco.jpg" },
+        { "name": "Ice Mocha", "price": "4.25 JD", "image": "menu/mocha.jpg" },
+        { "name": "Ice Matcha", "price": "4.25 JD", "image": "menu/matcha.jpg" }
+      ]
+    },
+    {
+      "category": "Tea",
+      "items": [
+        { "name": "Dirty Chai (Anise - English Tea - Coffee - Milk)", "price": "3.95 JD", "image": "menu/dirty-chai.jpg" },
+        { "name": "Ban Chai (Tea-Cardamom - Clove - Cinnamon)", "price": "2.95 JD", "image": "menu/ban-chai.jpg" },
+        { "name": "English Tea", "price": "2.50 JD", "image": "menu/english-tea.jpg" },
+        { "name": "Green Tea", "price": "2.50 JD", "image": "menu/green-tea.jpg" },
+        { "name": "Mix Herbs", "price": "2.50 JD", "image": "menu/mix-herbs.jpg" }
+      ]
+    },
+    {
+      "category": "Freshy",
+      "items": [
+        { "name": "Orange", "price": "3.50 JD", "image": "menu/orange-juice.jpg" },
+        { "name": "Lemon / Mint", "price": "3.50 JD", "image": "menu/lemon-mint.jpg" },
+        { "name": "Ice Tea (Lemon - Peach)", "price": "2.95 JD", "image": "menu/ice-tea.jpg" },
+        { "name": "Water", "price": "1.00 JD", "image": "menu/water.jpg" },
+        { "name": "Perrier", "price": "2.50 JD", "image": "menu/perrier.jpg" },
+        { "name": "Soda Water (G+)", "price": "2.25 JD", "image": "menu/soda-water.jpg" }
+      ]
+    },
+    {
+      "category": "Soup",
+      "items": [
+        { "name": "Ban Soup (Broccoli and Cheddar)", "price": "2.50 JD", "image": "menu/ban-soup.jpg" }
+      ]
+    },
+    {
+      "category": "Savory Delight",
+      "items": [
+        { "name": "Croissant Burrata + Roast Beef Pesto", "price": "4.50 JD", "image": "menu/burrata-beef-pesto.jpg" },
+        { "name": "Croissant Salmon Capers", "price": "4.50 JD", "image": "menu/salmon-capers.jpg" },
+        { "name": "Croissant Poached Eggs (Salmon)", "price": "4.50 JD", "image": "menu/poached-eggs-salmon.jpg" },
+        { "name": "Croissant Scrambled Mushroom/Salmon", "price": "4.50 JD", "image": "menu/scrambled-mushroom-salmon.jpg" },
+        { "name": "Croissant Omelette", "price": "3.90 JD", "image": "menu/croissant-omelette.jpg" },
+        { "name": "Croissant Haloumi", "price": "3.50 JD", "image": "menu/croissant-haloumi.jpg" },
+        { "name": "Croissant Turkey", "price": "3.50 JD", "image": "menu/croissant-turkey.jpg" },
+        { "name": "Croissant Roast Beef", "price": "3.50 JD", "image": "menu/croissant-roast-beef.jpg" },
+        { "name": "Croissant Baked Cheese", "price": "3.50 JD", "image": "menu/croissant-baked-cheese.jpg" },
+        { "name": "Croissant Jam + Grilled Akkawi Cheese", "price": "3.50 JD", "image": "menu/croissant-jam-akkawi.jpg" },
+        { "name": "Croissant Mix Cheese", "price": "3.50 JD", "image": "menu/croissant-mix-cheese.jpg" },
+        { "name": "Croissant Plain", "price": "1.50 JD", "image": "menu/croissant-plain.jpg" },
+        { "name": "Bagel (Salmon, Haloumi, Turkey)", "price": "3.50 JD", "image": "menu/bagel-choice.jpg" },
+        { "name": "Loaf Cherry Tomato", "price": "3.50 JD", "image": "menu/loaf-cherry-tomato.jpg" },
+        { "name": "Loaf Mushroom", "price": "3.50 JD", "image": "menu/loaf-mushroom.jpg" },
+        { "name": "Loaf Capsicum", "price": "3.50 JD", "image": "menu/loaf-capsicum.jpg" },
+        { "name": "Loaf Boiled Eggs", "price": "3.50 JD", "image": "menu/loaf-boiled-eggs.jpg" },
+        { "name": "Quiche", "price": "3.50 JD", "image": "menu/quiche.jpg" }
+      ]
+    },
+    {
+      "category": "Sweet Delight",
+      "items": [
+        { "name": "Croissant Disk (Chocolate, Pistachio, lotus, Almond, Strawberry)", "price": "4.00 JD", "image": "menu/croissant-disk.jpg" },
+        { "name": "Almond Pie (Dakwa)", "price": "4.00 JD", "image": "menu/almond-pie.jpg" },
+        { "name": "Waffle Tiramisu Croissant", "price": "3.50 JD", "image": "menu/tiramisu-waffle.jpg" },
+        { "name": "Croissant Chocolate", "price": "3.50 JD", "image": "menu/croissant-chocolate.jpg" },
+        { "name": "Croissant (Almond - Blueberry - Strawberry - Raspberry)", "price": "3.50 JD", "image": "menu/croissant-sweet-mix.jpg" },
+        { "name": "Croissant Custard (Blueberry - Strawberry - Raspberry)", "price": "3.50 JD", "image": "menu/croissant-custard.jpg" },
+        { "name": "Millefeuille Chocolate", "price": "4.50 JD", "image": "menu/millefeuille-chocolate.jpg" },
+        { "name": "Millefeuille (Custard - Strawberry - Blueberry)", "price": "3.75 JD", "image": "menu/millefeuille-fruit.jpg" },
+        { "name": "English Cake (Chocolate - Dates - Vanilla)", "price": "3.75 JD", "image": "menu/english-cake.jpg" }
+      ]
+    },
+    {
+      "category": "Börek",
+      "items": [
+        { "name": "Cheese", "price": "2.50 JD", "image": "menu/borek-cheese.jpg" },
+        { "name": "Spinach Cheese", "price": "2.50 JD", "image": "menu/borek-spinach.jpg" },
+        { "name": "Manageesh (of your choice)", "price": "2.50 JD", "image": "menu/manageesh.jpeg" }
+      ]
+    },
+    {
+      "category": "Pizza",
+      "items": [
+        { "name": "Ban Pizza with Burrata Cheese", "price": "4.50 JD", "image": "menu/pizza-burrata.jpg" },
+        { "name": "Vegetable Pizza", "price": "3.90 JD", "image": "menu/pizza-veggie.jpg" },
+        { "name": "Pepperoni Pizza", "price": "3.90 JD", "image": "menu/pizza-pepperoni.jpg" },
+        { "name": "Margarita Pizza", "price": "3.90 JD", "image": "menu/pizza-margarita.jpg" }
+      ]
+    }
+  ]
+}

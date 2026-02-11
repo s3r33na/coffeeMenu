@@ -1,1 +1,52 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+:root {
+  /* Primary Brand Colors */
+  --color-rich-espresso: #2D1B14;   /* Deep dark brown for text and headers */
+  --color-deep-crimson: #8B0000;    /* Inspired by the red plaid/gingham pattern */
+  --color-creamy-latte: #F5EBE0;    /* Soft, warm background color */
+  
+  /* Accent Colors */
+  --color-pistachio-green: #9EB384; /* For special callouts (Dubai Chocolate) */
+  --color-warm-amber: #D4A373;      /* For prices and dividers */
+  
+  /* Utility Colors */
+  --white: #FFFFFF;
+  --text-main: var(--color-rich-espresso);
+  --bg-main: var(--color-creamy-latte);
+}
+@theme {
+  --color-rich-espresso: var(--color-rich-espresso);
+  --color-deep-crimson: var(--color-deep-crimson);
+  --color-creamy-latte: var(--color-creamy-latte);
+  --color-pistachio-green: var(--color-pistachio-green);
+  --color-warm-amber: var(--color-warm-amber);
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
+::-webkit-scrollbar {
+  width: 8px;               
+  height: 4px;              
+  
+}
+
+
+::-webkit-scrollbar-track {
+  background: transparent;  
+  margin: 10px;             
+  
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3d2b1f;      
+  border-radius: 20px;      
+  border: 2px solid #fdfcf7; 
+  
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b0000;      
+  
+}
